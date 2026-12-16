@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>subtitulos</title>
+<style>
+@font-face{font-family:"Poppins";font-weight:600;src:url("assets/fonts/Poppins-SemiBold.ttf")}
+html,body{margin:0;padding:0}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}
+#base{position:absolute;top:0;left:0;width:1080px;height:1920px;object-fit:cover;z-index:0}
+.sub{position:absolute;top:1056px;height:192px;left:140px;right:140px;display:flex;align-items:center;justify-content:center;text-align:center;overflow-wrap:anywhere;white-space:normal;line-height:1.1;z-index:10}
+.t{font-family:"Poppins",sans-serif;font-weight:600;color:#FFFFFF;text-shadow:0px 4px 24px rgba(0,0,0,0.35);}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="subs" data-width="1080" data-height="1920" data-fps="30" data-start="0" data-duration="4.000">
+<video id="base" class="clip" data-start="0" data-duration="4.000" data-has-audio="true" src="../cortado.mp4" playsinline></video>
+<div class="clip sub" id="sub-0" data-start="0.970" data-duration="0.500"><span class="t" style="font-size:56px">tengo</span></div>
+<div class="clip sub" id="sub-1" data-start="1.470" data-duration="0.500"><span class="t" style="font-size:56px">una</span></div>
+<div class="clip sub" id="sub-2" data-start="1.970" data-duration="0.600"><span class="t" style="font-size:40px">at&amp;t &lt;b&gt;</span></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "data": [
+    { "name": "views", "period": "lifetime", "values": [{ "value": 2600 }] },
+    { "name": "reach", "period": "lifetime", "values": [{ "value": 2100 }] },
+    { "name": "saved", "period": "lifetime", "values": [{ "value": 61 }] },
+    { "name": "shares", "period": "lifetime", "values": [{ "value": "oops" }] },
+    { "name": "mystery_metric", "values": [{ "value": 1 }] }
+  ]
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>graficos</title>
+<style>
+@font-face{font-family:"Poppins";font-weight:600;src:url("assets/fonts/Poppins-SemiBold.ttf")}
+html,body{margin:0;padding:0}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}
+#base{position:absolute;top:0;left:0;width:1080px;height:1920px;object-fit:cover;z-index:0}
+.sub{position:absolute;top:1056px;height:192px;left:140px;right:140px;display:flex;align-items:center;justify-content:center;text-align:center;overflow-wrap:anywhere;white-space:normal;line-height:1.1;z-index:10}
+.t{font-family:"Poppins",sans-serif;font-weight:600;color:#FFFFFF;text-shadow:0px 4px 24px rgba(0,0,0,0.35);}
+@font-face{font-family:"Montserrat";font-weight:900;font-style:normal;src:url("assets/fonts/Montserrat%5Bwght%5D.ttf")}
+@font-face{font-family:"EB Garamond";font-weight:500;font-style:italic;src:url("assets/fonts/EBGaramond-Italic%5Bwght%5D.ttf")}
+.g-gancho{position:absolute;top:0;left:0;width:1080px;height:1920px;z-index:20}
+.g-pila{position:absolute;top:192px;height:480px;left:140px;right:140px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;}
+.gl{font-family:"Montserrat",sans-serif;font-weight:900;font-style:normal;color:#FFFFFF;letter-spacing:-0.01em;line-height:0.95;white-space:nowrap;text-shadow:0px 4px 24px rgba(0,0,0,0.35),0px 2px 5px rgba(0,0,0,0.55),0px 0px 30px rgba(0,0,0,0.5);paint-order:stroke fill;-webkit-text-stroke:0.07em rgba(0,0,0,0.5);}
+.gl.c{font-family:"EB Garamond",serif;font-weight:500;font-style:italic;padding:0.08em 0}
+@keyframes g-pop{from{opacity:0;transform:scale(0.8)}to{opacity:1;transform:scale(1)}}
+.g-flash{position:absolute;top:0;left:0;width:1080px;height:1920px;background:#FFFFFF;z-index:30;animation:g-flash 0.250s linear both}
+@keyframes g-flash{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+.g-cifra{position:absolute;top:220px;height:420px;left:140px;right:140px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:20}
+.cf{font-family:"Montserrat",sans-serif;font-weight:900;font-style:normal;line-height:0.9;white-space:nowrap;text-shadow:0px 4px 24px rgba(0,0,0,0.35),0px 2px 5px rgba(0,0,0,0.55),0px 0px 30px rgba(0,0,0,0.5);paint-order:stroke fill;-webkit-text-stroke:0.07em rgba(0,0,0,0.5);color:#FFFFFF}
+.cu{font-family:"Montserrat",sans-serif;font-weight:900;font-style:normal;line-height:0.9;white-space:nowrap;text-shadow:0px 4px 24px rgba(0,0,0,0.35),0px 2px 5px rgba(0,0,0,0.55),0px 0px 30px rgba(0,0,0,0.5);paint-order:stroke fill;-webkit-text-stroke:0.07em rgba(0,0,0,0.5);color:#E8C77A}
+@keyframes g-fade{from{opacity:1}to{opacity:0}}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="graficos" data-width="1080" data-height="1920" data-fps="30" data-start="0" data-duration="11.580">
+<video id="base" class="clip" data-start="0" data-duration="11.580" data-has-audio="true" src="../cortado.mp4" playsinline></video>
+<div class="clip sub" id="sub-0" data-start="4.220" data-duration="0.580"><span class="t" style="font-size:56px">la casa</span></div>
+<div class="clip sub" id="sub-3" data-start="10.840" data-duration="0.720"><span class="t" style="font-size:56px">de pesos</span></div>
+<div class="clip g-gancho" id="g-gancho" data-start="0.000" data-duration="1.770"><div class="g-pila"><div class="gl" style="font-size:153px;animation:g-pop 0.200s cubic-bezier(0.2,0.8,0.2,1) 0.000s both">TENGO</div><div class="gl c" style="font-size:84px;animation:g-pop 0.200s cubic-bezier(0.2,0.8,0.2,1) 0.420s both">A</div><div class="gl c" style="font-size:84px;animation:g-pop 0.200s cubic-bezier(0.2,0.8,0.2,1) 0.480s both">LA</div><div class="gl" style="font-size:153px;animation:g-pop 0.200s cubic-bezier(0.2,0.8,0.2,1) 0.570s both">VENTA</div></div></div>
+<div class="clip g-flash" id="g-gancho-flash" data-start="1.645" data-duration="0.250"></div>
+<div class="clip g-cifra" id="g-cifra-2" data-start="9.423" data-duration="2.000" style="animation:g-fade 0.120s linear 1.880s both"><div class="cf" style="font-size:350px;animation:g-pop 0.200s cubic-bezier(0.2,0.8,0.2,1) 0.000s both">350</div><div class="cu" style="font-size:70px;animation:g-pop 0.200s cubic-bezier(0.2,0.8,0.2,1) 0.920s both">MILLONES</div></div>
+</div>
+</body>
+</html>

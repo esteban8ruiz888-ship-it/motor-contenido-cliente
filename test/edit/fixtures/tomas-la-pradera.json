@@ -1,0 +1,1388 @@
+{
+ "nota": "Las 12 tomas de la demo de La Pradera: tramos y nivel de voz de cada una (ensamble solo de audio) y la transcripción local (whisper small). `esperado` es lo que se ve en el video: una persona hablando a la cámara o imágenes de la casa. `nivelesDb` es el nivel de cada palabra en la voz ya emparejada (nivelesDePalabras).",
+ "tomas": [
+  {
+   "archivo": "/t/MVI_3134.MP4",
+   "ini": 0,
+   "fin": 16.72,
+   "nivelDb": -12.616,
+   "esperado": "hablando"
+  },
+  {
+   "archivo": "/t/MVI_3284.MP4",
+   "ini": 16.72,
+   "fin": 23.68,
+   "nivelDb": -31.719,
+   "esperado": "apoyo"
+  },
+  {
+   "archivo": "/t/MVI_3147.MP4",
+   "ini": 23.68,
+   "fin": 36.32,
+   "nivelDb": -20.963,
+   "esperado": "hablando"
+  },
+  {
+   "archivo": "/t/MVI_3153.MP4",
+   "ini": 36.32,
+   "fin": 42.52,
+   "nivelDb": -20.607,
+   "esperado": "apoyo"
+  },
+  {
+   "archivo": "/t/MVI_3135.MP4",
+   "ini": 42.52,
+   "fin": 53.24,
+   "nivelDb": -19.507,
+   "esperado": "apoyo"
+  },
+  {
+   "archivo": "/t/MVI_3150.MP4",
+   "ini": 53.24,
+   "fin": 60.2,
+   "nivelDb": -49.942,
+   "esperado": "apoyo"
+  },
+  {
+   "archivo": "/t/MVI_3261.MP4",
+   "ini": 60.2,
+   "fin": 71.28,
+   "nivelDb": -20.649,
+   "esperado": "hablando"
+  },
+  {
+   "archivo": "/t/MVI_3149.MP4",
+   "ini": 71.28,
+   "fin": 78.48,
+   "nivelDb": -17.133,
+   "esperado": "apoyo"
+  },
+  {
+   "archivo": "/t/MVI_3263.MP4",
+   "ini": 78.48,
+   "fin": 97.24,
+   "nivelDb": -22.532,
+   "esperado": "hablando"
+  },
+  {
+   "archivo": "/t/MVI_3264.MP4",
+   "ini": 97.24,
+   "fin": 104.36,
+   "nivelDb": -24.469,
+   "esperado": "apoyo"
+  },
+  {
+   "archivo": "/t/MVI_3283.MP4",
+   "ini": 104.36,
+   "fin": 118,
+   "nivelDb": -20.772,
+   "esperado": "hablando"
+  },
+  {
+   "archivo": "/t/MVI_3285.MP4",
+   "ini": 118,
+   "fin": 124.16,
+   "nivelDb": -56.821,
+   "esperado": "apoyo"
+  }
+ ],
+ "palabras": [
+  {
+   "i": 0,
+   "texto": "te",
+   "inicio": 3.32,
+   "fin": 3.43
+  },
+  {
+   "i": 1,
+   "texto": "presenta",
+   "inicio": 3.43,
+   "fin": 4.297
+  },
+  {
+   "i": 2,
+   "texto": "dos",
+   "inicio": 4.297,
+   "fin": 4.57
+  },
+  {
+   "i": 3,
+   "texto": "y",
+   "inicio": 4.57,
+   "fin": 4.63
+  },
+  {
+   "i": 4,
+   "texto": "tres",
+   "inicio": 4.63,
+   "fin": 4.89
+  },
+  {
+   "i": 5,
+   "texto": "otras.",
+   "inicio": 4.89,
+   "fin": 5.1
+  },
+  {
+   "i": 6,
+   "texto": "Te",
+   "inicio": 7.15,
+   "fin": 7.28
+  },
+  {
+   "i": 7,
+   "texto": "presentamos",
+   "inicio": 7.28,
+   "fin": 7.83
+  },
+  {
+   "i": 8,
+   "texto": "esta",
+   "inicio": 7.83,
+   "fin": 8.04
+  },
+  {
+   "i": 9,
+   "texto": "espectacular",
+   "inicio": 8.04,
+   "fin": 8.76
+  },
+  {
+   "i": 10,
+   "texto": "cabaña",
+   "inicio": 8.76,
+   "fin": 9.23
+  },
+  {
+   "i": 11,
+   "texto": "ubicada",
+   "inicio": 9.23,
+   "fin": 9.72
+  },
+  {
+   "i": 12,
+   "texto": "en",
+   "inicio": 9.72,
+   "fin": 9.78
+  },
+  {
+   "i": 13,
+   "texto": "el",
+   "inicio": 9.78,
+   "fin": 9.88
+  },
+  {
+   "i": 14,
+   "texto": "conjunto",
+   "inicio": 9.88,
+   "fin": 10.316
+  },
+  {
+   "i": 15,
+   "texto": "La",
+   "inicio": 10.316,
+   "fin": 10.48
+  },
+  {
+   "i": 16,
+   "texto": "Pradera",
+   "inicio": 10.48,
+   "fin": 10.95
+  },
+  {
+   "i": 17,
+   "texto": "dentro",
+   "inicio": 10.95,
+   "fin": 11.17
+  },
+  {
+   "i": 18,
+   "texto": "del",
+   "inicio": 11.17,
+   "fin": 11.53
+  },
+  {
+   "i": 19,
+   "texto": "exclusivo",
+   "inicio": 11.53,
+   "fin": 12
+  },
+  {
+   "i": 20,
+   "texto": "condominio",
+   "inicio": 12,
+   "fin": 12.58
+  },
+  {
+   "i": 21,
+   "texto": "Ruitoque",
+   "inicio": 12.58,
+   "fin": 13.09
+  },
+  {
+   "i": 22,
+   "texto": "Golf",
+   "inicio": 13.09,
+   "fin": 13.57
+  },
+  {
+   "i": 23,
+   "texto": "Country",
+   "inicio": 13.57,
+   "fin": 13.75
+  },
+  {
+   "i": 24,
+   "texto": "Club.",
+   "inicio": 13.75,
+   "fin": 13.91
+  },
+  {
+   "i": 25,
+   "texto": "en",
+   "inicio": 14.35,
+   "fin": 14.53
+  },
+  {
+   "i": 26,
+   "texto": "Piedecuesta,",
+   "inicio": 14.53,
+   "fin": 15.1
+  },
+  {
+   "i": 27,
+   "texto": "Santander.",
+   "inicio": 15.1,
+   "fin": 15.48
+  },
+  {
+   "i": 28,
+   "texto": "Va",
+   "inicio": 16.75,
+   "fin": 17.05
+  },
+  {
+   "i": 29,
+   "texto": "a",
+   "inicio": 17.05,
+   "fin": 17.11
+  },
+  {
+   "i": 30,
+   "texto": "ser",
+   "inicio": 17.11,
+   "fin": 17.24
+  },
+  {
+   "i": 31,
+   "texto": "el",
+   "inicio": 17.24,
+   "fin": 17.3
+  },
+  {
+   "i": 32,
+   "texto": "ejercicio,",
+   "inicio": 17.3,
+   "fin": 18.067
+  },
+  {
+   "i": 33,
+   "texto": "pues...",
+   "inicio": 18.067,
+   "fin": 18.65
+  },
+  {
+   "i": 34,
+   "texto": "Eso",
+   "inicio": 19.15,
+   "fin": 19.39
+  },
+  {
+   "i": 35,
+   "texto": "no",
+   "inicio": 19.39,
+   "fin": 19.57
+  },
+  {
+   "i": 36,
+   "texto": "tiene",
+   "inicio": 19.57,
+   "fin": 19.67
+  },
+  {
+   "i": 37,
+   "texto": "mucha",
+   "inicio": 19.67,
+   "fin": 19.84
+  },
+  {
+   "i": 38,
+   "texto": "ciencia,",
+   "inicio": 19.84,
+   "fin": 20.72
+  },
+  {
+   "i": 39,
+   "texto": "me",
+   "inicio": 20.72,
+   "fin": 20.78
+  },
+  {
+   "i": 40,
+   "texto": "imagino",
+   "inicio": 20.78,
+   "fin": 21.24
+  },
+  {
+   "i": 41,
+   "texto": "que",
+   "inicio": 21.24,
+   "fin": 21.3
+  },
+  {
+   "i": 42,
+   "texto": "tiene",
+   "inicio": 21.3,
+   "fin": 21.55
+  },
+  {
+   "i": 43,
+   "texto": "que",
+   "inicio": 21.55,
+   "fin": 21.63
+  },
+  {
+   "i": 44,
+   "texto": "ser",
+   "inicio": 21.63,
+   "fin": 21.79
+  },
+  {
+   "i": 45,
+   "texto": "como",
+   "inicio": 21.79,
+   "fin": 21.98
+  },
+  {
+   "i": 46,
+   "texto": "jugar",
+   "inicio": 21.98,
+   "fin": 22.07
+  },
+  {
+   "i": 47,
+   "texto": "videojuego",
+   "inicio": 22.07,
+   "fin": 24.5
+  },
+  {
+   "i": 48,
+   "texto": "Cuenta",
+   "inicio": 25.6,
+   "fin": 25.88
+  },
+  {
+   "i": 49,
+   "texto": "con",
+   "inicio": 25.88,
+   "fin": 26.22
+  },
+  {
+   "i": 50,
+   "texto": "370",
+   "inicio": 26.22,
+   "fin": 26.914
+  },
+  {
+   "i": 51,
+   "texto": "metros",
+   "inicio": 26.914,
+   "fin": 27.26
+  },
+  {
+   "i": 52,
+   "texto": "cuadrados,",
+   "inicio": 27.26,
+   "fin": 27.81
+  },
+  {
+   "i": 53,
+   "texto": "en",
+   "inicio": 27.81,
+   "fin": 27.89
+  },
+  {
+   "i": 54,
+   "texto": "el",
+   "inicio": 27.89,
+   "fin": 28.02
+  },
+  {
+   "i": 55,
+   "texto": "primer",
+   "inicio": 28.02,
+   "fin": 28.39
+  },
+  {
+   "i": 56,
+   "texto": "nivel",
+   "inicio": 28.39,
+   "fin": 28.68
+  },
+  {
+   "i": 57,
+   "texto": "encontramos",
+   "inicio": 28.68,
+   "fin": 29.29
+  },
+  {
+   "i": 58,
+   "texto": "sala",
+   "inicio": 29.29,
+   "fin": 29.58
+  },
+  {
+   "i": 59,
+   "texto": "comedor",
+   "inicio": 29.58,
+   "fin": 30.09
+  },
+  {
+   "i": 60,
+   "texto": "cocina",
+   "inicio": 30.09,
+   "fin": 30.485
+  },
+  {
+   "i": 61,
+   "texto": "integral",
+   "inicio": 30.485,
+   "fin": 31.05
+  },
+  {
+   "i": 62,
+   "texto": "abierta,",
+   "inicio": 31.05,
+   "fin": 31.792
+  },
+  {
+   "i": 63,
+   "texto": "con",
+   "inicio": 31.792,
+   "fin": 31.852
+  },
+  {
+   "i": 64,
+   "texto": "electrodomésticos",
+   "inicio": 31.852,
+   "fin": 32.855
+  },
+  {
+   "i": 65,
+   "texto": "empotrados",
+   "inicio": 32.855,
+   "fin": 33.49
+  },
+  {
+   "i": 66,
+   "texto": "marca",
+   "inicio": 33.49,
+   "fin": 33.86
+  },
+  {
+   "i": 67,
+   "texto": "Ariston",
+   "inicio": 33.86,
+   "fin": 34.36
+  },
+  {
+   "i": 68,
+   "texto": "y",
+   "inicio": 34.36,
+   "fin": 34.63
+  },
+  {
+   "i": 69,
+   "texto": "KitchenAid.",
+   "inicio": 34.63,
+   "fin": 35.05
+  },
+  {
+   "i": 70,
+   "texto": "en",
+   "inicio": 41.34,
+   "fin": 41.43
+  },
+  {
+   "i": 71,
+   "texto": "el",
+   "inicio": 41.43,
+   "fin": 41.57
+  },
+  {
+   "i": 72,
+   "texto": "segundo",
+   "inicio": 41.57,
+   "fin": 41.905
+  },
+  {
+   "i": 73,
+   "texto": "nivel.",
+   "inicio": 41.905,
+   "fin": 42.67
+  },
+  {
+   "i": 74,
+   "texto": "Un",
+   "inicio": 43.64,
+   "fin": 43.77
+  },
+  {
+   "i": 75,
+   "texto": "espacio",
+   "inicio": 43.77,
+   "fin": 44.15
+  },
+  {
+   "i": 76,
+   "texto": "disponible",
+   "inicio": 44.15,
+   "fin": 44.61
+  },
+  {
+   "i": 77,
+   "texto": "en",
+   "inicio": 44.61,
+   "fin": 44.7
+  },
+  {
+   "i": 78,
+   "texto": "el",
+   "inicio": 44.7,
+   "fin": 44.86
+  },
+  {
+   "i": 79,
+   "texto": "piso",
+   "inicio": 44.86,
+   "fin": 45.17
+  },
+  {
+   "i": 80,
+   "texto": "inferior",
+   "inicio": 45.17,
+   "fin": 45.54
+  },
+  {
+   "i": 81,
+   "texto": "ideal",
+   "inicio": 45.54,
+   "fin": 46.005
+  },
+  {
+   "i": 82,
+   "texto": "para",
+   "inicio": 46.005,
+   "fin": 46.22
+  },
+  {
+   "i": 83,
+   "texto": "adaptarlo",
+   "inicio": 46.22,
+   "fin": 46.77
+  },
+  {
+   "i": 84,
+   "texto": "según",
+   "inicio": 46.77,
+   "fin": 47.01
+  },
+  {
+   "i": 85,
+   "texto": "tus",
+   "inicio": 47.01,
+   "fin": 47.14
+  },
+  {
+   "i": 86,
+   "texto": "necesidades.",
+   "inicio": 47.14,
+   "fin": 47.85
+  },
+  {
+   "i": 87,
+   "texto": "de",
+   "inicio": 53.55,
+   "fin": 53.83
+  },
+  {
+   "i": 88,
+   "texto": "la",
+   "inicio": 53.83,
+   "fin": 53.9
+  },
+  {
+   "i": 89,
+   "texto": "Iglesia",
+   "inicio": 53.9,
+   "fin": 53.96
+  },
+  {
+   "i": 90,
+   "texto": "de",
+   "inicio": 53.96,
+   "fin": 54.02
+  },
+  {
+   "i": 91,
+   "texto": "Jesucristo",
+   "inicio": 54.02,
+   "fin": 54.08
+  },
+  {
+   "i": 92,
+   "texto": "de",
+   "inicio": 54.08,
+   "fin": 54.14
+  },
+  {
+   "i": 93,
+   "texto": "los",
+   "inicio": 54.14,
+   "fin": 54.2
+  },
+  {
+   "i": 94,
+   "texto": "Santos",
+   "inicio": 54.2,
+   "fin": 54.26
+  },
+  {
+   "i": 95,
+   "texto": "de",
+   "inicio": 54.26,
+   "fin": 54.32
+  },
+  {
+   "i": 96,
+   "texto": "los",
+   "inicio": 54.32,
+   "fin": 54.38
+  },
+  {
+   "i": 97,
+   "texto": "Últimos",
+   "inicio": 54.38,
+   "fin": 54.44
+  },
+  {
+   "i": 98,
+   "texto": "días.",
+   "inicio": 54.44,
+   "fin": 54.5
+  },
+  {
+   "i": 99,
+   "texto": "La",
+   "inicio": 60.86,
+   "fin": 61.41
+  },
+  {
+   "i": 100,
+   "texto": "propiedad",
+   "inicio": 61.41,
+   "fin": 61.78
+  },
+  {
+   "i": 101,
+   "texto": "tiene",
+   "inicio": 61.78,
+   "fin": 61.97
+  },
+  {
+   "i": 102,
+   "texto": "un",
+   "inicio": 61.97,
+   "fin": 62.07
+  },
+  {
+   "i": 103,
+   "texto": "disponible.",
+   "inicio": 62.07,
+   "fin": 63.54
+  },
+  {
+   "i": 104,
+   "texto": "¡Undo",
+   "inicio": 64.01,
+   "fin": 64.42
+  },
+  {
+   "i": 105,
+   "texto": "así!",
+   "inicio": 64.42,
+   "fin": 64.78
+  },
+  {
+   "i": 106,
+   "texto": "La",
+   "inicio": 65.97,
+   "fin": 66.11
+  },
+  {
+   "i": 107,
+   "texto": "propiedad",
+   "inicio": 66.11,
+   "fin": 66.46
+  },
+  {
+   "i": 108,
+   "texto": "tiene",
+   "inicio": 66.46,
+   "fin": 66.64
+  },
+  {
+   "i": 109,
+   "texto": "un",
+   "inicio": 66.64,
+   "fin": 66.7
+  },
+  {
+   "i": 110,
+   "texto": "disponible",
+   "inicio": 66.7,
+   "fin": 67.18
+  },
+  {
+   "i": 111,
+   "texto": "en",
+   "inicio": 67.18,
+   "fin": 67.24
+  },
+  {
+   "i": 112,
+   "texto": "el",
+   "inicio": 67.24,
+   "fin": 67.385
+  },
+  {
+   "i": 113,
+   "texto": "piso",
+   "inicio": 67.385,
+   "fin": 67.72
+  },
+  {
+   "i": 114,
+   "texto": "inferior,",
+   "inicio": 67.72,
+   "fin": 68.13
+  },
+  {
+   "i": 115,
+   "texto": "ideal",
+   "inicio": 68.13,
+   "fin": 68.5
+  },
+  {
+   "i": 116,
+   "texto": "para",
+   "inicio": 68.5,
+   "fin": 68.84
+  },
+  {
+   "i": 117,
+   "texto": "adaptar",
+   "inicio": 68.84,
+   "fin": 69.05
+  },
+  {
+   "i": 118,
+   "texto": "los",
+   "inicio": 69.05,
+   "fin": 69.2
+  },
+  {
+   "i": 119,
+   "texto": "seguntos",
+   "inicio": 69.2,
+   "fin": 69.7
+  },
+  {
+   "i": 120,
+   "texto": "necesidades",
+   "inicio": 69.7,
+   "fin": 70.2
+  },
+  {
+   "i": 121,
+   "texto": "¡A",
+   "inicio": 71.31,
+   "fin": 71.44
+  },
+  {
+   "i": 122,
+   "texto": "la",
+   "inicio": 71.44,
+   "fin": 71.612
+  },
+  {
+   "i": 123,
+   "texto": "comedor!",
+   "inicio": 71.612,
+   "fin": 73.37
+  },
+  {
+   "i": 124,
+   "texto": "¡Andi-V!",
+   "inicio": 75.91,
+   "fin": 76.53
+  },
+  {
+   "i": 125,
+   "texto": "Cuantanitas",
+   "inicio": 77.48,
+   "fin": 78.32
+  },
+  {
+   "i": 126,
+   "texto": "tiene.",
+   "inicio": 78.32,
+   "fin": 78.64
+  },
+  {
+   "i": 127,
+   "texto": "en",
+   "inicio": 80.89,
+   "fin": 81.3
+  },
+  {
+   "i": 128,
+   "texto": "el",
+   "inicio": 81.3,
+   "fin": 81.36
+  },
+  {
+   "i": 129,
+   "texto": "exterior.",
+   "inicio": 81.36,
+   "fin": 82.56
+  },
+  {
+   "i": 130,
+   "texto": "En",
+   "inicio": 83.85,
+   "fin": 84.05
+  },
+  {
+   "i": 131,
+   "texto": "el",
+   "inicio": 84.05,
+   "fin": 84.17
+  },
+  {
+   "i": 132,
+   "texto": "exterior",
+   "inicio": 84.17,
+   "fin": 84.71
+  },
+  {
+   "i": 133,
+   "texto": "encontramos",
+   "inicio": 84.71,
+   "fin": 85.11
+  },
+  {
+   "i": 134,
+   "texto": "momento.",
+   "inicio": 85.11,
+   "fin": 85.83
+  },
+  {
+   "i": 135,
+   "texto": "2,",
+   "inicio": 86.53,
+   "fin": 86.81
+  },
+  {
+   "i": 136,
+   "texto": "3",
+   "inicio": 86.81,
+   "fin": 87.45
+  },
+  {
+   "i": 137,
+   "texto": "En",
+   "inicio": 90.34,
+   "fin": 90.49
+  },
+  {
+   "i": 138,
+   "texto": "el",
+   "inicio": 90.49,
+   "fin": 90.55
+  },
+  {
+   "i": 139,
+   "texto": "exterior",
+   "inicio": 90.55,
+   "fin": 91.2
+  },
+  {
+   "i": 140,
+   "texto": "encontramos",
+   "inicio": 91.2,
+   "fin": 91.7
+  },
+  {
+   "i": 141,
+   "texto": "espacios",
+   "inicio": 91.7,
+   "fin": 92
+  },
+  {
+   "i": 142,
+   "texto": "rodeados",
+   "inicio": 92,
+   "fin": 92.34
+  },
+  {
+   "i": 143,
+   "texto": "de",
+   "inicio": 92.34,
+   "fin": 92.584
+  },
+  {
+   "i": 144,
+   "texto": "naturaleza,",
+   "inicio": 92.584,
+   "fin": 93.16
+  },
+  {
+   "i": 145,
+   "texto": "con",
+   "inicio": 93.16,
+   "fin": 93.34
+  },
+  {
+   "i": 146,
+   "texto": "zona",
+   "inicio": 93.34,
+   "fin": 93.71
+  },
+  {
+   "i": 147,
+   "texto": "barbecue",
+   "inicio": 93.71,
+   "fin": 94.2
+  },
+  {
+   "i": 148,
+   "texto": "ideal",
+   "inicio": 94.2,
+   "fin": 94.57
+  },
+  {
+   "i": 149,
+   "texto": "para",
+   "inicio": 94.57,
+   "fin": 94.928
+  },
+  {
+   "i": 150,
+   "texto": "compartir",
+   "inicio": 94.928,
+   "fin": 95.28
+  },
+  {
+   "i": 151,
+   "texto": "momentos",
+   "inicio": 95.28,
+   "fin": 95.688
+  },
+  {
+   "i": 152,
+   "texto": "especiales",
+   "inicio": 95.688,
+   "fin": 96.05
+  },
+  {
+   "i": 153,
+   "texto": "Espacio",
+   "inicio": 97.1,
+   "fin": 97.75
+  },
+  {
+   "i": 154,
+   "texto": "Verde",
+   "inicio": 97.75,
+   "fin": 98.35
+  },
+  {
+   "i": 155,
+   "texto": "Acá",
+   "inicio": 103.66,
+   "fin": 104.02
+  },
+  {
+   "i": 156,
+   "texto": "pues",
+   "inicio": 104.02,
+   "fin": 104.35
+  },
+  {
+   "i": 157,
+   "texto": "Una",
+   "inicio": 106.15,
+   "fin": 106.41
+  },
+  {
+   "i": 158,
+   "texto": "propiedad",
+   "inicio": 106.41,
+   "fin": 106.83
+  },
+  {
+   "i": 159,
+   "texto": "que",
+   "inicio": 106.83,
+   "fin": 106.96
+  },
+  {
+   "i": 160,
+   "texto": "combina",
+   "inicio": 106.96,
+   "fin": 107.488
+  },
+  {
+   "i": 161,
+   "texto": "naturaleza,",
+   "inicio": 107.488,
+   "fin": 108.25
+  },
+  {
+   "i": 162,
+   "texto": "exclusividad,",
+   "inicio": 108.25,
+   "fin": 108.87
+  },
+  {
+   "i": 163,
+   "texto": "tecnología",
+   "inicio": 108.87,
+   "fin": 109.39
+  },
+  {
+   "i": 164,
+   "texto": "y",
+   "inicio": 109.39,
+   "fin": 109.56
+  },
+  {
+   "i": 165,
+   "texto": "privacidad.",
+   "inicio": 109.56,
+   "fin": 110.15
+  },
+  {
+   "i": 166,
+   "texto": "disponible",
+   "inicio": 110.62,
+   "fin": 111.2
+  },
+  {
+   "i": 167,
+   "texto": "por",
+   "inicio": 111.2,
+   "fin": 111.51
+  },
+  {
+   "i": 168,
+   "texto": "3500",
+   "inicio": 111.51,
+   "fin": 112.29
+  },
+  {
+   "i": 169,
+   "texto": "millones",
+   "inicio": 112.29,
+   "fin": 112.52
+  },
+  {
+   "i": 170,
+   "texto": "de",
+   "inicio": 112.52,
+   "fin": 112.68
+  },
+  {
+   "i": 171,
+   "texto": "pesos.",
+   "inicio": 112.68,
+   "fin": 112.99
+  },
+  {
+   "i": 172,
+   "texto": "Si",
+   "inicio": 113.29,
+   "fin": 113.436
+  },
+  {
+   "i": 173,
+   "texto": "te",
+   "inicio": 113.436,
+   "fin": 113.59
+  },
+  {
+   "i": 174,
+   "texto": "interesa",
+   "inicio": 113.59,
+   "fin": 114.24
+  },
+  {
+   "i": 175,
+   "texto": "contactame",
+   "inicio": 114.24,
+   "fin": 114.64
+  },
+  {
+   "i": 176,
+   "texto": "y",
+   "inicio": 114.64,
+   "fin": 114.7
+  },
+  {
+   "i": 177,
+   "texto": "agendamos",
+   "inicio": 114.7,
+   "fin": 115.18
+  },
+  {
+   "i": 178,
+   "texto": "una",
+   "inicio": 115.18,
+   "fin": 115.45
+  },
+  {
+   "i": 179,
+   "texto": "visita.",
+   "inicio": 115.45,
+   "fin": 115.7
+  },
+  {
+   "i": 180,
+   "texto": "de",
+   "inicio": 122.91,
+   "fin": 123.21
+  },
+  {
+   "i": 181,
+   "texto": "la",
+   "inicio": 123.21,
+   "fin": 123.27
+  },
+  {
+   "i": 182,
+   "texto": "ciudad",
+   "inicio": 123.27,
+   "fin": 123.33
+  },
+  {
+   "i": 183,
+   "texto": "de",
+   "inicio": 123.33,
+   "fin": 123.39
+  },
+  {
+   "i": 184,
+   "texto": "Ruitoque.",
+   "inicio": 123.39,
+   "fin": 123.45
+  }
+ ],
+ "nivelesDb": [
+  -20.5,
+  -21.9,
+  -31.1,
+  -31.7,
+  -35,
+  -37.7,
+  -19.8,
+  -18.7,
+  -29.1,
+  -19.7,
+  -15.9,
+  -19.4,
+  -21.7,
+  -30.9,
+  -22.9,
+  -18.9,
+  -15.4,
+  -25.1,
+  -22,
+  -23.5,
+  -23,
+  -20.8,
+  -20,
+  -27.3,
+  -17.5,
+  -24.2,
+  -20.3,
+  -26.5,
+  -19.4,
+  -13.8,
+  -18.2,
+  -13,
+  -25.2,
+  -25.2,
+  -34,
+  -16.7,
+  -20.4,
+  -19.4,
+  -25.6,
+  -26.8,
+  -21.1,
+  -13.9,
+  -23.4,
+  -24.2,
+  -19.8,
+  -19.8,
+  -21.2,
+  -31,
+  -16.9,
+  -17.6,
+  -19.6,
+  -20.4,
+  -15.5,
+  -20.7,
+  -23.9,
+  -21.3,
+  -17.2,
+  -24.5,
+  -17.4,
+  -19.7,
+  -23.5,
+  -19.3,
+  -30.5,
+  -18.5,
+  -21.7,
+  -20.1,
+  -22.3,
+  -20.3,
+  -28.4,
+  -24.2,
+  -21.8,
+  -19.2,
+  -20.9,
+  -17.3,
+  -19,
+  -18.6,
+  -22.8,
+  -16.2,
+  -19.9,
+  -24.7,
+  -17.8,
+  -18.3,
+  -16,
+  -20.7,
+  -26.9,
+  -30.6,
+  -27.1,
+  -29.7,
+  -35.1,
+  -45.2,
+  -43.9,
+  -40.4,
+  -42.1,
+  -42.8,
+  -42,
+  -29,
+  -37.5,
+  -43.7,
+  -42.5,
+  -36.9,
+  -15.9,
+  -17.3,
+  -23.6,
+  -22.3,
+  -26.7,
+  -25.3,
+  -22.3,
+  -17.4,
+  -21.2,
+  -23,
+  -21.1,
+  -18.6,
+  -33.6,
+  -20.6,
+  -18.2,
+  -16.7,
+  -18.2,
+  -16.1,
+  -24.2,
+  -23.6,
+  -25.7,
+  -10.9,
+  -11.9,
+  -19.3,
+  -32.6,
+  -26.5,
+  -26.5,
+  -17.2,
+  -18.3,
+  -20.9,
+  -49.2,
+  -16.7,
+  -17.5,
+  -21.3,
+  -23.2,
+  -29,
+  -26.6,
+  -13.7,
+  -11.8,
+  -17.9,
+  -19.2,
+  -18.2,
+  -18,
+  -20.3,
+  -22.9,
+  -24.5,
+  -19.3,
+  -22.3,
+  -17.6,
+  -21.4,
+  -23.2,
+  -25.1,
+  -24.6,
+  -20.2,
+  -13.7,
+  -26.8,
+  -21,
+  -15.7,
+  -15.5,
+  -25,
+  -20.4,
+  -20.8,
+  -19.2,
+  -23.5,
+  -21.6,
+  -22.8,
+  -21.3,
+  -17.4,
+  -23.1,
+  -24.4,
+  -21.8,
+  -30.1,
+  -27.2,
+  -20.5,
+  -17,
+  -15.3,
+  -18,
+  -20.5,
+  -19.5,
+  -31.1,
+  -38,
+  -33.2,
+  -37.2,
+  -39.5,
+  -39.4
+ ]
+}

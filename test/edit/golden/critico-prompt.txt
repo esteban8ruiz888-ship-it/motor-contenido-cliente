@@ -1,0 +1,19 @@
+Te paso 2 cuadros del video, en este orden:
+- Cuadro 1: segundo 1,2 s
+- Cuadro 2: segundo 2,4 s
+
+Lo que el plan quiere mostrar: gancho de 4 palabras 1,1–3,2 s
+
+Para cada cuadro responde estas seis preguntas (usa el id de la izquierda como «regla»):
+- cara: ¿Algún texto o gráfico toca la cara?
+- zona-segura: ¿Todo está dentro de la zona segura (lejos de los bordes y de los botones de Instagram)?
+- texto-cortado: ¿Hay algún texto cortado o que se sale de la pantalla?
+- una-idea: ¿Hay una sola idea en pantalla a la vez?
+- subtitulo-repetido: ¿El subtítulo repite lo mismo que dice un gráfico al mismo tiempo?
+- logos: ¿Aparecen logos o marcas reales?
+
+Gravedad «bloquea»: algo tapa la cara, un texto está cortado o fuera de la zona segura, o hay dos ideas en pantalla a la vez. Gravedad «aviso»: todo lo demás que valga la pena mirar.
+No apruebes el video: solo informa. Si un cuadro no tiene problemas, deja su lista vacía.
+Puedes dar hasta 5 sugerencias cortas, en español simple.
+
+Responde solo con este JSON: {"cuadros":[{"n":1,"problemas":[{"regla":"cara","gravedad":"bloquea","detalle":"..."}]}],"sugerencias":["..."]}

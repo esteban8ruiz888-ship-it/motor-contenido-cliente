@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "lienzo": {
+    "ancho": 1080,
+    "alto": 1920,
+    "fps": 30
+  },
+  "subtitulos": {
+    "modo": "frase",
+    "tipografia": {
+      "familia": "Instrument Serif",
+      "archivo": "InstrumentSerif-Italic.ttf",
+      "peso": 400,
+      "tamanoPx": 68,
+      "minPx": 40,
+      "letras": "original"
+    },
+    "color": "#FFF8EC",
+    "sombra": {
+      "x": 0,
+      "y": 2,
+      "desenfoquePx": 14,
+      "color": "#000000",
+      "opacidad": 0.6
+    },
+    "caja": null,
+    "acento": {
+      "color": "#D4AF6A",
+      "cifras": true
+    },
+    "contorno": null,
+    "palabraActiva": null,
+    "dobleLinea": null,
+    "frase": {
+      "maxPalabras": 3,
+      "maxS": 2.5
+    },
+    "zona": {
+      "arribaPx": 1200,
+      "abajoPx": 1320
+    },
+    "zonasSeguras": {
+      "arribaPx": 220,
+      "abajoPx": 380,
+      "izquierdaPx": 140,
+      "derechaPx": 140
+    },
+    "palabra": {
+      "legibleS": 0.15,
+      "maxS": 0.6,
+      "adelantoS": 0.03,
+      "maxPorTrozo": 2,
+      "palabraCortaLetras": 3,
+      "sostenS": 0.15
+    },
+    "entrada": {
+      "tipo": "aparecer",
+      "duracionS": 0.2
+    }
+  },
+  "graficos": {
+    "texto": "#FFFFFF",
+    "sombra": {
+      "x": 0,
+      "y": 6,
+      "desenfoquePx": 30,
+      "color": "#000000",
+      "opacidad": 0.28
+    },
+    "acento": {
+      "principal": "#D4AF6A",
+      "lujo": "#F5EBDD"
+    },
+    "entrada": {
+      "popS": 0.2,
+      "adelantoS": 0.03,
+      "curva": [
+        0.2,
+        0.8,
+        0.2,
+        1
+      ]
+    },
+    "salida": {
+      "tipo": "barrido",
+      "duracionS": 0.25
+    },
+    "gancho": {
+      "pesada": {
+        "familia": "Instrument Serif",
+        "archivo": "InstrumentSerif-Italic.ttf",
+        "peso": 400,
+        "cursiva": true
+      },
+      "chica": {
+        "familia": "EB Garamond",
+        "archivo": "EBGaramond-Italic[wght].ttf",
+        "peso": 500,
+        "cursiva": true
+      },
+      "letras": "minusculas",
+      "espaciadoEm": -0.02,
+      "pesadaPx": {
+        "min": 100,
+        "max": 250
+      },
+      "chicaRel": {
+        "min": 0.45,
+        "max": 0.55
+      },
+      "interlineaEm": 0.9,
+      "anchoEm": 0.6,
+      "lineas": {
+        "min": 3,
+        "max": 5
+      },
+      "zona": {
+        "arribaPx": 192,
+        "abajoPx": 672
+      },
+      "empiezaAntesDeS": 3,
+      "armadoS": {
+        "min": 1.2,
+        "max": 1.5
+      },
+      "duracionS": {
+        "min": 1.5,
+        "max": 3
+      },
+      "sostenS": 1,
+      "opciones": {
+        "min": 2,
+        "max": 3
+      }
+    },
+    "cifra": {
+      "pesada": {
+        "familia": "Montserrat",
+        "archivo": "Montserrat[wght].ttf",
+        "peso": 900,
+        "cursiva": false
+      },
+      "tamanoPx": {
+        "min": 150,
+        "max": 420
+      },
+      "unidadRel": 0.2,
+      "anchoEm": 0.76,
+      "interlineaEm": 0.9,
+      "zona": {
+        "arribaPx": 220,
+        "abajoPx": 640
+      },
+      "duracionS": {
+        "min": 1,
+        "max": 2
+      },
+      "sostenS": 0.8,
+      "maxPorVideo": 3,
+      "salidaS": 0.12
+    },
+    "caraLibre": null,
+    "zoomMaxPct": 6,
+    "palabraDetras": {
+      "zona": {
+        "arribaPx": 192,
+        "abajoPx": 672
+      },
+      "pxMax": 520,
+      "color": "#FFFFFF",
+      "opacidad": 1
+    },
+    "animacionTexto": "letra-por-letra",
+    "contraste": "sombra",
+    "zoomSuave": true
+  },
+  "sonido": {
+    "efectos": {
+      "nivelDb": 22,
+      "adelantoMs": 30,
+      "separacionMinS": 0.7,
+      "cortes": {
+        "modo": "grandes",
+        "quitadoMinS": 1
+      },
+      "gancho": true,
+      "cifra": true,
+      "whoosh": {
+        "duracionS": 0.55,
+        "graveHz": 250,
+        "agudoHz": 5000,
+        "semilla": 11
+      },
+      "golpe": {
+        "duracionS": 0.4,
+        "semilla": 12
+      }
+    },
+    "musica": {
+      "modo": "auto",
+      "carpeta": "brand/recursos/musica",
+      "bpm": 122,
+      "nivelDb": 12,
+      "duckDb": 7,
+      "ataqueMs": 30,
+      "liberacionMs": 350,
+      "mantenerMs": 250,
+      "semilla": 21
+    },
+    "master": {
+      "lufs": -14,
+      "picoMaxDb": -1.5,
+      "margenPicoDb": 0.5,
+      "toleranciaLu": 0.5,
+      "gananciaMaxDb": 20
+    }
+  },
+  "recorte": {
+    "activo": false,
+    "motor": "auto",
+    "calidad": "equilibrada",
+    "suavizadoCuadros": 3,
+    "bordeSuavePx": 2,
+    "erosionPx": 1,
+    "visibleMinimo": 0.35
+  },
+  "apoyo": {
+    "activo": true,
+    "coberturaPct": {
+      "min": 35,
+      "max": 60
+    },
+    "escala": 1.25,
+    "velocidadMax": 1.5
+  },
+  "transiciones": {
+    "tipo": "zoom"
+  },
+  "carrusel": {
+    "duracionS": 4,
+    "entrada": {
+      "inicioS": 0.15,
+      "escalonS": 0.14
+    },
+    "salidaS": 0.3,
+    "zonas": {
+      "chip": {
+        "arribaPx": 140,
+        "abajoPx": 200
+      },
+      "titulo": {
+        "arribaPx": 240,
+        "abajoPx": 760
+      },
+      "cuerpo": {
+        "arribaPx": 800,
+        "abajoPx": 1180
+      },
+      "pie": {
+        "arribaPx": 1230,
+        "abajoPx": 1290
+      }
+    },
+    "tituloPx": {
+      "min": 84,
+      "max": 150
+    },
+    "cuerpoPx": 44,
+    "itemPx": 52,
+    "chipPx": 30,
+    "piePx": 28,
+    "acento": "estilo",
+    "sonido": {
+      "modo": "ninguno",
+      "efectosDb": 3,
+      "toleranciaLu": 0.5
+    }
+  }
+}

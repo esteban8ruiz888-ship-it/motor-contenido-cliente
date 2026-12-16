@@ -1,0 +1,15 @@
+node_modules
+data/
+out/
+.env
+.next
+dist
+
+# vistas previas de los regalos (se regeneran)
+regalos/**/preview/
+
+# la música propia de cada cliente (nunca va a la base compartida)
+brand/recursos/musica/
+
+# cuadros y máscaras temporales del recorte (pasada 2)
+recorte-tmp/

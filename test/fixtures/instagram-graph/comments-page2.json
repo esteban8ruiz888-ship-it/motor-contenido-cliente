@@ -1,0 +1,7 @@
+{
+  "data": [
+    { "id": "18000000000000005", "text": "Quiero info SOFTWARE", "timestamp": "2026-11-05T13:00:00+0000", "username": "pedro" },
+    { "id": "18000000000000006", "text": "agente?", "timestamp": "2026-11-05T13:10:00+0000", "from": { "id": "999", "username": "sofia" } }
+  ],
+  "paging": { "cursors": { "before": "b2", "after": "CURSOR3" } }
+}

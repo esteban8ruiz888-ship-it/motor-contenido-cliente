@@ -1,0 +1,37 @@
+{
+  "data": [
+    {
+      "id": "17900000000000001",
+      "caption": "Automatizá tus reportes #mc-abcd1234",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/GrA1/",
+      "timestamp": "2026-11-01T10:00:00+0000",
+      "like_count": 310,
+      "comments_count": 14
+    },
+    {
+      "id": "17900000000000002",
+      "caption": "5 prompts que uso todos los días",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "permalink": "https://www.instagram.com/p/GrA2/",
+      "timestamp": "2026-11-02T10:00:00+0000",
+      "like_count": 120,
+      "comments_count": 8
+    },
+    {
+      "id": "17900000000000003",
+      "media_type": "IMAGE",
+      "media_product_type": "FEED",
+      "permalink": "https://www.instagram.com/p/GrA3/",
+      "timestamp": "2026-11-03T10:00:00+0000",
+      "like_count": "n/a"
+    },
+    {
+      "id": "17900000000000004",
+      "caption": "sin fecha"
+    }
+  ],
+  "paging": { "cursors": { "before": "x", "after": "y" } }
+}

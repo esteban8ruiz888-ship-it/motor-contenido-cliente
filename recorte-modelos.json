@@ -1,0 +1,22 @@
+{
+  "modelos": [
+    {
+      "id": "modnet",
+      "archivo": "modnet.onnx",
+      "url": null,
+      "bytes": null,
+      "sha256": null,
+      "licencia": "Apache-2.0",
+      "fuente": "https://github.com/ZHKKKe/MODNet (README, sección License, y LICENSE: Apache-2.0 para código, modelos y demos). El ONNX oficial está en Google Drive (onnx/README.md), sin tamaño ni huella publicados: falta confirmarlos."
+    },
+    {
+      "id": "mediapipe",
+      "archivo": "selfie_segmenter.tflite",
+      "url": null,
+      "bytes": null,
+      "sha256": null,
+      "licencia": "Apache-2.0",
+      "fuente": "https://huggingface.co/litert-community/MediaPipe-ImageSegmenter-Selfie-Square (ficha del modelo: apache-2.0), enlazada desde https://developers.google.com/edge/mediapipe/solutions/vision/image_segmenter. Falta confirmar la descarga: la página del archivo lo marca para revisar."
+    }
+  ]
+}

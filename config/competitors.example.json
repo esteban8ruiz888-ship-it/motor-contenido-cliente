@@ -1,0 +1,5 @@
+[
+  { "platform": "instagram", "handle": "demo_creator_a" },
+  { "platform": "instagram", "handle": "demo_creator_b", "use": "remix" },
+  { "platform": "instagram", "handle": "demo_reference", "use": "reference" }
+]

@@ -1,0 +1,48 @@
+{
+  "name": "motor-contenido",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.21.0",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "db:migrate": "node --env-file-if-exists=.env src/cli/migrate.ts",
+    "radar": "node --env-file-if-exists=.env src/cli/radar.ts",
+    "metrics": "node --env-file-if-exists=.env src/cli/metrics.ts",
+    "leads": "node --env-file-if-exists=.env src/cli/leads.ts",
+    "classify": "node --env-file-if-exists=.env src/cli/classify.ts",
+    "transcribe": "node --env-file-if-exists=.env src/cli/transcribe.ts",
+    "script": "node --env-file-if-exists=.env src/cli/script.ts",
+    "plan": "node --env-file-if-exists=.env src/cli/plan.ts",
+    "carousel": "node --env-file-if-exists=.env src/cli/carousel.ts",
+    "daily": "node --env-file-if-exists=.env src/cli/daily.ts",
+    "learn": "node --env-file-if-exists=.env src/cli/learn.ts",
+    "lesson:approve": "node --env-file-if-exists=.env src/cli/lesson-approve.ts",
+    "lesson:add": "node --env-file-if-exists=.env src/cli/lesson-add.ts",
+    "export-edit": "node --env-file-if-exists=.env src/cli/export-edit.ts",
+    "brand:check": "node --env-file-if-exists=.env src/cli/brand-check.ts",
+    "panel": "node --env-file-if-exists=.env src/cli/panel.ts",
+    "edit": "node --env-file-if-exists=.env src/cli/edit.ts",
+    "edit:arnes": "node --env-file-if-exists=.env src/cli/edit-arnes.ts",
+    "edit:e2e": "node --env-file-if-exists=.env src/cli/edit-e2e.ts",
+    "estilo:importar": "node --env-file-if-exists=.env src/cli/estilo-importar.ts",
+    "estilo:guardar": "node --env-file-if-exists=.env src/cli/estilo-guardar.ts",
+    "estilo:reglas": "node --env-file-if-exists=.env src/cli/estilo-reglas.ts",
+    "recorte:preparar": "node --env-file-if-exists=.env src/cli/recorte-preparar.ts"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "handle": "tu.marca",
+  "name": null,
+  "avatar": null,
+  "mascot": "robot",
+  "growthGoal": { "followers": 10000, "by": "2027-12-31" },
+  "topicMaxChars": 22,
+  "accents": {
+    "pilar-uno": "#2563EB",
+    "pilar-dos": "#7C3AED",
+    "pilar-tres": "#059669"
+  },
+  "gifts": {},
+  "hashtags": {
+    "default": ["#emprendedores", "#marketingdigital", "#inteligenciaartificial"]
+  },
+  "offerByPillar": {
+    "pilar-uno": "oferta-uno",
+    "pilar-dos": "oferta-uno",
+    "pilar-tres": "oferta-uno"
+  }
+}

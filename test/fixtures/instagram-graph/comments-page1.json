@@ -1,0 +1,12 @@
+{
+  "data": [
+    { "id": "18000000000000001", "text": "PH por favor!", "timestamp": "2026-11-05T12:00:00+0000", "username": "ana_admin" },
+    { "id": "18000000000000002", "text": "me encantó", "timestamp": "2026-11-05T12:05:00+0000", "username": "luis" },
+    { "id": "18000000000000003", "text": "sin usuario", "timestamp": "2026-11-05T12:06:00+0000" },
+    { "id": "18000000000000004", "text": "fecha rota", "timestamp": "nope", "username": "maria" }
+  ],
+  "paging": {
+    "cursors": { "before": "b1", "after": "CURSOR2" },
+    "next": "https://graph.instagram.com/v27.0/17900000000000001/comments?access_token=SECRET-TOKEN-123&after=CURSOR2"
+  }
+}

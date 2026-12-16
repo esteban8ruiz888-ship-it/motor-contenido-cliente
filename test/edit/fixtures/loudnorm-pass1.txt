@@ -1,0 +1,16 @@
+      encoder         : Lavc63.1.102 pcm_s16le
+[Parsed_loudnorm_5 @ 0x13df071b0] 
+{
+	"input_i" : "-13.89",
+	"input_tp" : "-3.82",
+	"input_lra" : "1.50",
+	"input_thresh" : "-23.89",
+	"output_i" : "-14.06",
+	"output_tp" : "-4.15",
+	"output_lra" : "1.30",
+	"output_thresh" : "-24.06",
+	"normalization_type" : "dynamic",
+	"target_offset" : "0.06"
+}
+[out#0/null @ 0x13de19040] video:0KiB audio:8700KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:11.60 bitrate=N/A speed=48.5x elapsed=0:00:00.23    
